@@ -1,0 +1,50 @@
+body{
+    background-image: url(https://as2.ftcdn.net/v2/jpg/03/40/59/99/1000_F_340599981_C1lZr8s8PTQ5BGXHVgH0lU8mwcgyHq7J.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.img1{
+    height: 500px;
+    width: 500px;
+    float: left;
+}
+.img2{
+    height: 150px;
+    width: 150px;
+    float: right;    
+}
+.img3{
+    height: 200px;
+    width: 200px;
+    animation-name: speed;
+    animation-duration: 5.1s;
+    animation-delay: 0s;
+    animation-direction: forwards;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-play-state: running;
+    animation-fill-mode: forwards;
+    margin-top: 100px;
+}
+.img4{
+   height: 200px;
+   width: 200px;
+   animation-name: speed;
+   animation-duration: 5s;
+   animation-delay: 0s;
+   animation-direction: forwards;
+   animation-iteration-count: 1;
+   animation-timing-function: linear;
+   animation-play-state: running;
+   animation-fill-mode: forwards;}
+   
+
+
+
+
+
+
+@keyframes speed{
+   from{transform: translate(0px,0px) scale(1);}
+   to{transform: translate(600px,-600px) scale(0);}}
